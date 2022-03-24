@@ -5,12 +5,14 @@
 | Component | Description |
 | --- | --- |
 | CPU | Intel Xeon W-2265 - 19.25MB Cache - 3.50 GHz - 12 Core, 24 Thread - TDP: 165W |
-| Memory | SJ Hynix - 512GB DDR4-3200AA (PC4-25600) ECC - 8x 64GB DIMMs |
+| Memory | SJ Hynix - 512GB DDR4-3200AA (PC4-25600) ECC\* - 8x 64GB DIMMs |
 | GPU | Nvidia GeForce RTX 3080 Ti - PCIe 4.0 x16 - 12GB GDDR6 - Clock: 1370 MHz - Max TDP: 350W |
 | Boot Storage | 1TB NVMe SSD |
 | Data Storage | 8TB 7.2KRPM SATA HDD |
 | PSU | 1x Dell 950W Switching Power Supply |
 | Chassis | Dell Precision 5820 |
+
+\*Intel specifies that only DDR4-2933 is compatible with the Xeon W-2265, yet this configuration does seem to work currently.
 
 ![](https://github.com/madmax-codewarrior-0/osu-forestry-rda-machine/raw/main/photos/forestry-rda-inside.jpg)
 
