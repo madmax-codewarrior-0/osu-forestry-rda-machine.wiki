@@ -1,1 +1,0 @@
-1. Intel specifies the memory compatibility as DDR4-2933, yet this configuration does work.
