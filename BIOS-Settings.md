@@ -142,6 +142,8 @@ Boot List Option: UEFI
 - [ ] Low
 - [X] Auto
 
+`#( The following sliders were adjusted for adequate cooling. The CPU will get hot (80C +) without it. )`
+
 #### PCIe Slot Zone
 
     + 15  -----------------I---------------------------------------------------------------------------------------
