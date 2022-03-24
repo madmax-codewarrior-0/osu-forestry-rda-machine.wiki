@@ -1,4 +1,4 @@
-### ***All items listed are those that were changed from the default BIOS settings, or explicitly need to be set as noted here.***
+### ***All items listed are those that were changed from the default BIOS settings, or explicitly need to be set as specified here.***
 
 <details><summary><b> General </b></summary>
 
